@@ -1,0 +1,27 @@
+# dữ liệu
+data/raw/
+data/clean/
+data/processed/
+*.parquet
+*.jsonl
+!crawl_manifest.sample.jsonl
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.egg-info/
+
+# notebook
+.ipynb_checkpoints/
+
+# os
+.DS_Store
+Thumbs.db
+
+# secrets / browser state
+cookies*.json
+storage_state.json
