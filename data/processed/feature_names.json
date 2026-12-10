@@ -1,0 +1,14 @@
+[
+ "log_comment_count",
+ "log_distinct_videos",
+ "log_total_likes",
+ "log_max_likes",
+ "mean_likes_per_comment",
+ "reply_rate",
+ "log_reply_received",
+ "mean_text_len",
+ "emoji_rate",
+ "laugh_rate",
+ "log_active_days",
+ "reply_ratio"
+]

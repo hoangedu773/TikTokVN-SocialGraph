@@ -1,0 +1,74 @@
+{
+ "videos": {
+  "DM1": {
+   "aweme_id": "7355706755701165330",
+   "total_reported": 1470,
+   "fetched": 795
+  },
+  "DM3": {
+   "aweme_id": "7454922651987954952",
+   "total_reported": 1213,
+   "fetched": 459
+  },
+  "THL2": {
+   "aweme_id": "7471118771936070920",
+   "total_reported": 1728,
+   "fetched": 1246
+  },
+  "THL3": {
+   "aweme_id": "7476705483290692882",
+   "total_reported": 1079,
+   "fetched": 563
+  },
+  "THL1": {
+   "aweme_id": "7504139810169212178",
+   "total_reported": 17729,
+   "fetched": 11286
+  },
+  "DM2": {
+   "aweme_id": "7546193806241189138",
+   "total_reported": 1462,
+   "fetched": 475
+  },
+  "DM5": {
+   "aweme_id": "7546280617172880658",
+   "total_reported": 992,
+   "fetched": 417
+  },
+  "DM4": {
+   "aweme_id": "7546292051952930056",
+   "total_reported": 1170,
+   "fetched": 402
+  },
+  "TG1": {
+   "aweme_id": "7684719587337719058",
+   "total_reported": 13502,
+   "fetched": 8012
+  },
+  "TG5": {
+   "aweme_id": "7688593413242932498",
+   "total_reported": 1523,
+   "fetched": 368
+  },
+  "TG3": {
+   "aweme_id": "7693042070973353217",
+   "total_reported": 2981,
+   "fetched": 1940
+  },
+  "TG2": {
+   "aweme_id": "7699417221424073985",
+   "total_reported": 3149,
+   "fetched": 325
+  },
+  "TG4": {
+   "aweme_id": "7700099988080119047",
+   "total_reported": 2516,
+   "fetched": 446
+  }
+ },
+ "rows": 26566,
+ "unique_users": 25737,
+ "with_emoji": 9258,
+ "with_emoticon": 1548,
+ "empty_text_dropped": 168
+}

@@ -1,0 +1,69 @@
+{
+ "generated_at": "2026-12-10T09:21:55.729762+00:00",
+ "nodes": 25737,
+ "node_features": [
+  "log_comment_count",
+  "log_distinct_videos",
+  "log_total_likes",
+  "log_max_likes",
+  "mean_likes_per_comment",
+  "reply_rate",
+  "log_reply_received",
+  "mean_text_len",
+  "emoji_rate",
+  "laugh_rate",
+  "log_active_days",
+  "reply_ratio"
+ ],
+ "node_feature_stats": {
+  "mean": {
+   "log_comment_count": 0.7049506902694702,
+   "log_distinct_videos": 0.6965024471282959,
+   "log_total_likes": 0.507661759853363,
+   "log_max_likes": 0.5055652856826782,
+   "mean_likes_per_comment": 48.658531188964844,
+   "reply_rate": 0.05509509518742561,
+   "log_reply_received": 0.10147937387228012,
+   "mean_text_len": 33.81239700317383,
+   "emoji_rate": 0.3467939496040344,
+   "laugh_rate": 0.11874248832464218,
+   "log_active_days": 0.6975384950637817,
+   "reply_ratio": 0.032059747725725174
+  },
+  "std": {
+   "log_comment_count": 0.07779291272163391,
+   "log_distinct_videos": 0.0370827354490757,
+   "log_total_likes": 1.0078078508377075,
+   "log_max_likes": 1.0050734281539917,
+   "mean_likes_per_comment": 1264.801513671875,
+   "reply_rate": 0.17966406047344208,
+   "log_reply_received": 0.3957442045211792,
+   "mean_text_len": 45.6729736328125,
+   "emoji_rate": 0.47413530945777893,
+   "laugh_rate": 0.3213411867618561,
+   "log_active_days": 0.043479252606630325,
+   "reply_ratio": 0.11878394335508347
+  }
+ },
+ "comments": 26566,
+ "replies": 6311,
+ "edges": 10450,
+ "edges_by_kind": {
+  "1": 10132,
+  "0": 318
+ },
+ "circles": 21,
+ "nodes_in_circles": 733,
+ "pairs": 17396,
+ "pairs_by_label": {
+  "1": 10450,
+  "0": 6946
+ },
+ "pairs_by_split": {
+  "train": 12091,
+  "test": 3262,
+  "val": 2043
+ },
+ "comments_with_emoji": 9258,
+ "comments_with_emoticon": 1548
+}

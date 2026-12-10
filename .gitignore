@@ -1,10 +1,20 @@
-# dữ liệu
+# dữ liệu thô — không commit
 data/raw/
-data/clean/
-data/processed/
-*.parquet
-*.jsonl
 !crawl_manifest.sample.jsonl
+
+# dữ liệu đã xử lý — commit để chia sẻ
+!data/processed/
+!data/processed/**
+!data/clean/comments.parquet
+!data/clean/replies.parquet
+!data/clean/seed-labels.json
+!data/clean/clean-report.json
+data/clean/*.json
+!data/clean/seed-labels.json
+!data/clean/clean-report.json
+!data/clean/reply-targets.json
+
+*.parquet.local
 
 # python
 __pycache__/
